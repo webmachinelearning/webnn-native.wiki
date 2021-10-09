@@ -65,3 +65,5 @@ out/
 ```
 
 Following this [guide](https://www.electronforge.io/) for more configuration of Electron Forge.
+
+**Tips**: Electron-forge would take a few minutes to check system environment on Windows (while which only take a few seconds on Linux), simply creating an flag file named `.skip-forge-system-check` in your home directory will skip these checks and shave off your forge start time.
