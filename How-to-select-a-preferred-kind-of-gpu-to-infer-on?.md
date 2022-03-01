@@ -18,4 +18,4 @@ When **DXGI_GPU_PREFERENCE_HIGH_PERFORMANCE** is specified for the GpuPreference
 1. dGPUs
 1. iGPUs
 ## Notices:
-Please notice that you should ensure that all of the iGPUs and dGPUs you want to specify have been installed successfully with proper drivers and enabled in the BIOS configuration. Otherwise, the computer's primary (NULL) adapter might also be called "Microsoft Basic Render Driver" may be used.
+Please notice that you should ensure that all of the iGPUs and dGPUs you want to specify have been installed successfully with proper drivers and enabled in the BIOS configuration ("Internal Graphics" in the Chipset column should be in mode "Enabled" not "Auto".). Otherwise, the computer's primary (NULL) adapter might also be called "Microsoft Basic Render Driver" may be used.
